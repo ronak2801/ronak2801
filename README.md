@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Hi, I'm Ronak Karmur!
 
-<!--
-**ronak2801/ronak2801** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Machine Learning Engineer  
+🎓 MSc Artificial Intelligence (Distinction) – University of Essex  
+📍 Based in UK  
 
-Here are some ideas to get you started:
+I design and deploy real-world AI systems that drive measurable business impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Research Focus
+
+Brain-Controlled Robotic Exoskeleton using EEG signals  
+- 77.9% motor imagery classification accuracy  
+- SVM & CSP-based signal processing  
+- Real-time robotic control integration  
+
+---
+
+## 💼 Professional Highlights
+
+- Increased cross-selling revenue by 15% using ML forecasting
+- Reduced food waste by 15% through AI-powered application
+- Improved industrial efficiency by 25% via automation systems
+
+---
+
+## 🛠 Tech Stack
+
+**Languages:** Python, SQL, JavaScript, C++  
+**ML:** PyTorch, TensorFlow, SVM  
+**Backend:** Flask, Django  
+**Databases:** PostgreSQL, MySQL  
+**Tools:** Git, Docker, AWS  
+
+---
+
+## 📫 Connect With Me
+
+🔗 LinkedIn: www.linkedin.com/in/ronakkarmur  
+📧 Email: ronakkarmur2801@gmail.com
